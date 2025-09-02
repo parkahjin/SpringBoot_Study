@@ -1,0 +1,41 @@
+{{>layouts/header}}
+
+<table class="table">
+  <thead>
+    <tr>
+      <th scope="col">Id</th>
+      <th scope="col">UserId</th>
+      <th scope="col">Email</th>
+      <th scope="col">Password</th>
+      <th scope="col">Password Check</th>
+      <th scope="col">Gender</th>
+      <th scope="col">Address</th>
+      <th scope="col">구분</th>
+    </tr>
+  </thead>
+  <tbody>
+   {{#articleList}}
+    <tr>
+      <th scope="row">{{Id}}</th>
+      <td>{{userId}}</td>
+      <td>{{email}}</td>
+      <td>{{passwd}}</td>
+      <td>{{check_passwd}}</td>
+      <td>{{gender}}</td>
+      <td>{{address}}</td>
+      <td>
+       	  <a href="/articles/{{articleListId}}/edit" class="btn btn-success">수정</a>
+          <a href="/articles/delete" class="btn btn-danger">삭제</a>
+      </td>
+    </tr>
+   {{/articleList}}
+  </tbody>
+</table>
+
+<div class="text-center">
+    <a href="/articles/new" class="text-decoration-none">
+        <button type="button" class="btn btn-success">등록</button>
+    </a>
+</div>
+
+{{>layouts/footer}}

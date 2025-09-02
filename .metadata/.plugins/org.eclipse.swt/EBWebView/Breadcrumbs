@@ -1,0 +1,64 @@
+2:52:18 Microsoft.Shutdown.TabStripModel.ShouldRunUnloadListenerBeforeClosing_false
+2:52:18 Tab24 RenderProcessGone
+2:52:18 Microsoft.UnloadController.ClearUnloadState
+2:52:18 Microsoft.Shutdown.TabStripModel.RunUnloadListenerBeforeClosing_false
+2:52:18 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosedAll
+2:52:18 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
+2:52:18 Microsoft.UnloadController.ClearUnloadState
+2:52:18 Browser24 Close Tab24 at 0
+2:52:18 Tab24 WebContentsDestroyed
+2:52:18 Microsoft.UnloadController.TabStripEmpty
+2:52:18 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+2:52:18 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+2:52:18 Microsoft.Shutdown.OnWindowClosing
+2:52:18 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+2:52:18 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+2:52:18 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+2:52:18 Widget Closed: BrowserFrame
+2:52:18 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+2:52:18 Microsoft.Shutdown.OnWindowClosing
+2:52:18 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
+2:52:18 Microsoft.Browser_Removed
+2:52:18 Microsoft.NewBrowser_Popup
+2:52:18 Microsoft.BrowserList.AddBrowser
+2:52:18 Browser25 Insert active Tab25 at 0
+2:52:19 Tab25 StartNav286 #auto_toplevel
+2:52:19 Tab25 StartNav287 #typed
+2:52:19 Tab25 FinishNav286
+2:52:19 Tab25 PageLoad
+2:52:19 Tab25 FinishNav287
+2:52:19 Tab25 PageLoad
+2:52:21 Tab25 StartNav288 #typed
+2:52:21 Tab25 FinishNav288
+2:52:21 Tab25 PageLoad
+2:52:24 Tab25 StartNav289 #typed
+2:52:24 Tab25 FinishNav289
+2:52:24 Tab25 PageLoad
+2:52:26 Tab25 StartNav290 #typed
+2:52:26 Tab25 FinishNav290
+2:52:26 Tab25 PageLoad
+2:52:27 Tab25 StartNav291 #typed
+2:52:28 Tab25 FinishNav291
+2:52:28 Tab25 PageLoad
+2:52:30 Tab25 StartNav292 #typed
+2:52:30 Tab25 FinishNav292
+2:52:30 Tab25 PageLoad
+2:53:41 Tab25 StartNav293 #typed
+2:53:41 Tab25 FinishNav293
+2:53:41 Tab25 PageLoad
+2:53:44 Tab25 StartNav294 #typed
+2:53:44 Tab25 FinishNav294
+2:53:44 Tab25 PageLoad
+2:53:47 Tab25 StartNav295 #typed
+2:53:47 Tab25 FinishNav295
+2:53:47 Tab25 PageLoad
+2:55:07 Tab25 StartNav296 #typed
+2:55:07 Tab25 FinishNav296
+2:55:07 Tab25 PageLoad
+2:55:08 Tab25 StartNav297 #typed
+2:55:08 Tab25 FinishNav297
+2:55:08 Tab25 PageLoad
+2:55:17 Tab25 StartNav298 #typed
+2:55:17 Tab25 FinishNav298
+2:55:17 Tab25 PageLoad
+3:25:04 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp

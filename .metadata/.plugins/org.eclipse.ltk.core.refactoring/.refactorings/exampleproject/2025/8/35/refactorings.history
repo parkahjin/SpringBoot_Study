@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy package &apos;com.example.demo&apos; to &apos;example_project/src/main/java&apos;&#x0D;&#x0A;- Original project: &apos;exampleproject&apos;&#x0D;&#x0A;- Destination element: &apos;example_project/src/main/java&apos;&#x0D;&#x0A;- Original element: &apos;exampleproject/src/main/java/com.example.demo&apos;" description="Copy package" destination="=example_project/src\/main\/java=/gradle_scope=/main=/=/gradle_used_by_scope=/main,test=/" element1="/src\/main\/java=/gradle_scope=/main=/=/gradle_used_by_scope=/main,test=/&lt;com.example.demo" flags="589830" fragments="1" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyPackages" stamp="1756100828256" version="1.0"/>
+</session>
